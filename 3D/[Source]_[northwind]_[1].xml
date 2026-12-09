@@ -55,22 +55,22 @@
           <column name="CategoryID">
             <discovered_name>CategoryID</discovered_name>
             <data_type>int identity</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="CategoryName">
             <discovered_name>CategoryName</discovered_name>
             <data_type size="15">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Description" nullable="true">
             <discovered_name>Description</discovered_name>
             <data_type>ntext</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Picture" nullable="true">
             <discovered_name>Picture</discovered_name>
             <data_type>image</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
         </columns>
         <table_icon>user_table.png</table_icon>
@@ -87,132 +87,132 @@
           <column name="ShipName" nullable="true">
             <discovered_name>ShipName</discovered_name>
             <data_type size="40">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ShipAddress" nullable="true">
             <discovered_name>ShipAddress</discovered_name>
             <data_type size="60">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ShipCity" nullable="true">
             <discovered_name>ShipCity</discovered_name>
             <data_type size="15">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ShipRegion" nullable="true">
             <discovered_name>ShipRegion</discovered_name>
             <data_type size="15">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ShipPostalCode" nullable="true">
             <discovered_name>ShipPostalCode</discovered_name>
             <data_type size="10">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ShipCountry" nullable="true">
             <discovered_name>ShipCountry</discovered_name>
             <data_type size="15">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="CustomerID" nullable="true">
             <discovered_name>CustomerID</discovered_name>
             <data_type size="5">nchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="CustomerName">
             <discovered_name>CustomerName</discovered_name>
             <data_type size="40">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Address" nullable="true">
             <discovered_name>Address</discovered_name>
             <data_type size="60">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="City" nullable="true">
             <discovered_name>City</discovered_name>
             <data_type size="15">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Region" nullable="true">
             <discovered_name>Region</discovered_name>
             <data_type size="15">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="PostalCode" nullable="true">
             <discovered_name>PostalCode</discovered_name>
             <data_type size="10">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Country" nullable="true">
             <discovered_name>Country</discovered_name>
             <data_type size="15">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Salesperson">
             <discovered_name>Salesperson</discovered_name>
             <data_type size="31">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="OrderID">
             <discovered_name>OrderID</discovered_name>
             <data_type>int</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="OrderDate" nullable="true">
             <discovered_name>OrderDate</discovered_name>
             <data_type>datetime</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="RequiredDate" nullable="true">
             <discovered_name>RequiredDate</discovered_name>
             <data_type>datetime</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ShippedDate" nullable="true">
             <discovered_name>ShippedDate</discovered_name>
             <data_type>datetime</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ShipperName">
             <discovered_name>ShipperName</discovered_name>
             <data_type size="40">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ProductID">
             <discovered_name>ProductID</discovered_name>
             <data_type>int</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ProductName">
             <discovered_name>ProductName</discovered_name>
             <data_type size="40">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="UnitPrice">
             <discovered_name>UnitPrice</discovered_name>
             <data_type>money</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Quantity">
             <discovered_name>Quantity</discovered_name>
             <data_type>smallint</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Discount">
             <discovered_name>Discount</discovered_name>
             <data_type>real</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ExtendedPrice" nullable="true">
             <discovered_name>ExtendedPrice</discovered_name>
             <data_type>money</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Freight" nullable="true">
             <discovered_name>Freight</discovered_name>
             <data_type>money</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
         </columns>
         <table_icon>view_table.png</table_icon>
@@ -226,73 +226,73 @@
           <column name="OrderID">
             <discovered_name>OrderID</discovered_name>
             <data_type>int identity</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="CustomerID" nullable="true">
             <discovered_name>CustomerID</discovered_name>
             <data_type size="5">nchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="EmployeeID" nullable="true">
             <discovered_name>EmployeeID</discovered_name>
             <data_type>int</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="OrderDate" nullable="true">
             <discovered_name>OrderDate</discovered_name>
             <data_type>datetime</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="RequiredDate" nullable="true">
             <discovered_name>RequiredDate</discovered_name>
             <data_type>datetime</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ShippedDate" nullable="true">
             <discovered_name>ShippedDate</discovered_name>
             <data_type>datetime</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ShipVia" nullable="true">
             <discovered_name>ShipVia</discovered_name>
             <data_type>int</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Freight" nullable="true">
             <discovered_name>Freight</discovered_name>
             <data_type>money</data_type>
             <default_value>((0))</default_value>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ShipName" nullable="true">
             <discovered_name>ShipName</discovered_name>
             <data_type size="40">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ShipAddress" nullable="true">
             <discovered_name>ShipAddress</discovered_name>
             <data_type size="60">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ShipCity" nullable="true">
             <discovered_name>ShipCity</discovered_name>
             <data_type size="15">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ShipRegion" nullable="true">
             <discovered_name>ShipRegion</discovered_name>
             <data_type size="15">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ShipPostalCode" nullable="true">
             <discovered_name>ShipPostalCode</discovered_name>
             <data_type size="10">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ShipCountry" nullable="true">
             <discovered_name>ShipCountry</discovered_name>
             <data_type size="15">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
         </columns>
         <table_icon>user_table.png</table_icon>
@@ -306,57 +306,57 @@
           <column name="ProductID">
             <discovered_name>ProductID</discovered_name>
             <data_type>int identity</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ProductName">
             <discovered_name>ProductName</discovered_name>
             <data_type size="40">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="SupplierID" nullable="true">
             <discovered_name>SupplierID</discovered_name>
             <data_type>int</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="CategoryID" nullable="true">
             <discovered_name>CategoryID</discovered_name>
             <data_type>int</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="QuantityPerUnit" nullable="true">
             <discovered_name>QuantityPerUnit</discovered_name>
             <data_type size="20">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="UnitPrice" nullable="true">
             <discovered_name>UnitPrice</discovered_name>
             <data_type>money</data_type>
             <default_value>((0))</default_value>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="UnitsInStock" nullable="true">
             <discovered_name>UnitsInStock</discovered_name>
             <data_type>smallint</data_type>
             <default_value>((0))</default_value>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="UnitsOnOrder" nullable="true">
             <discovered_name>UnitsOnOrder</discovered_name>
             <data_type>smallint</data_type>
             <default_value>((0))</default_value>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ReorderLevel" nullable="true">
             <discovered_name>ReorderLevel</discovered_name>
             <data_type>smallint</data_type>
             <default_value>((0))</default_value>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Discontinued">
             <discovered_name>Discontinued</discovered_name>
             <data_type>bit</data_type>
             <default_value>((0))</default_value>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
         </columns>
         <table_icon>user_table.png</table_icon>
@@ -370,12 +370,12 @@
           <column name="RegionID">
             <discovered_name>RegionID</discovered_name>
             <data_type>int</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="RegionDescription">
             <discovered_name>RegionDescription</discovered_name>
             <data_type size="50">nchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
         </columns>
         <table_icon>user_table.png</table_icon>
@@ -389,17 +389,17 @@
           <column name="ShipperID">
             <discovered_name>ShipperID</discovered_name>
             <data_type>int identity</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="CompanyName">
             <discovered_name>CompanyName</discovered_name>
             <data_type size="40">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Phone" nullable="true">
             <discovered_name>Phone</discovered_name>
             <data_type size="24">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
         </columns>
         <table_icon>user_table.png</table_icon>
@@ -413,62 +413,62 @@
           <column name="SupplierID">
             <discovered_name>SupplierID</discovered_name>
             <data_type>int identity</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="CompanyName">
             <discovered_name>CompanyName</discovered_name>
             <data_type size="40">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ContactName" nullable="true">
             <discovered_name>ContactName</discovered_name>
             <data_type size="30">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="ContactTitle" nullable="true">
             <discovered_name>ContactTitle</discovered_name>
             <data_type size="30">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Address" nullable="true">
             <discovered_name>Address</discovered_name>
             <data_type size="60">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="City" nullable="true">
             <discovered_name>City</discovered_name>
             <data_type size="15">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Region" nullable="true">
             <discovered_name>Region</discovered_name>
             <data_type size="15">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="PostalCode" nullable="true">
             <discovered_name>PostalCode</discovered_name>
             <data_type size="10">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Country" nullable="true">
             <discovered_name>Country</discovered_name>
             <data_type size="15">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Phone" nullable="true">
             <discovered_name>Phone</discovered_name>
             <data_type size="24">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="Fax" nullable="true">
             <discovered_name>Fax</discovered_name>
             <data_type size="24">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="HomePage" nullable="true">
             <discovered_name>HomePage</discovered_name>
             <data_type>ntext</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
         </columns>
         <table_icon>user_table.png</table_icon>
@@ -482,17 +482,17 @@
           <column name="TerritoryID">
             <discovered_name>TerritoryID</discovered_name>
             <data_type size="20">nvarchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="TerritoryDescription">
             <discovered_name>TerritoryDescription</discovered_name>
             <data_type size="50">nchar</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
           <column name="RegionID">
             <discovered_name>RegionID</discovered_name>
             <data_type>int</data_type>
-            <created_by>Discovery</created_by>
+            <created_by>Imported</created_by>
           </column>
         </columns>
         <table_icon>user_table.png</table_icon>
