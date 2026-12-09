@@ -370,7 +370,7 @@
 						<CurrentValue>19</CurrentValue>
 					</Procedure>
 					<KPI_Fact_Table Type="UnsignedInt32" Name="KPI Fact Table">
-						<DefaultValue>0</DefaultValue>
+						<DefaultValue>3</DefaultValue>
 						<CurrentValue>0</CurrentValue>
 					</KPI_Fact_Table>
 					<Host_Script Type="UnsignedInt32" Name="Host Script">
@@ -410,7 +410,7 @@
 						<CurrentValue>1</CurrentValue>
 					</Connection>
 					<Dimension_View Type="UnsignedInt32" Name="Dimension View">
-						<DefaultValue>6</DefaultValue>
+						<DefaultValue>5</DefaultValue>
 						<CurrentValue>0</CurrentValue>
 					</Dimension_View>
 					<Export Type="UnsignedInt32" Name="Export">
@@ -418,11 +418,11 @@
 						<CurrentValue>15</CurrentValue>
 					</Export>
 					<Cube Type="UnsignedInt32" Name="Cube">
-						<DefaultValue>5</DefaultValue>
+						<DefaultValue>0</DefaultValue>
 						<CurrentValue>0</CurrentValue>
 					</Cube>
 					<Cube_Virtual Type="UnsignedInt32" Name="Cube Virtual">
-						<DefaultValue>7</DefaultValue>
+						<DefaultValue>6</DefaultValue>
 						<CurrentValue>0</CurrentValue>
 					</Cube_Virtual>
 					<View Type="UnsignedInt32" Name="View">
@@ -434,15 +434,15 @@
 						<CurrentValue>14</CurrentValue>
 					</Retro>
 					<Retro_Copy Type="UnsignedInt32" Name="Retro Copy">
-						<DefaultValue>3</DefaultValue>
+						<DefaultValue>4</DefaultValue>
 						<CurrentValue>0</CurrentValue>
 					</Retro_Copy>
 					<OLAP_Cube Type="UnsignedInt32" Name="OLAP Cube">
-						<DefaultValue>2</DefaultValue>
+						<DefaultValue>1</DefaultValue>
 						<CurrentValue>0</CurrentValue>
 					</OLAP_Cube>
 					<OLAP_Dimension Type="UnsignedInt32" Name="OLAP Dimension">
-						<DefaultValue>1</DefaultValue>
+						<DefaultValue>2</DefaultValue>
 						<CurrentValue>0</CurrentValue>
 					</OLAP_Dimension>
 					<Data_Store Type="UnsignedInt32" Name="Data Store">
@@ -474,7 +474,7 @@
 						<CurrentValue>18</CurrentValue>
 					</Custom2>
 					<UIConfig Type="UnsignedInt32" Name="UIConfig">
-						<DefaultValue>4</DefaultValue>
+						<DefaultValue>7</DefaultValue>
 						<CurrentValue>0</CurrentValue>
 					</UIConfig>
 				</Object_Type_Order>
